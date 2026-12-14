@@ -1,0 +1,75 @@
+1. Navbar
+
+- SmartBite AI logo
+- Home
+- Explore Restaurants
+- My Recommendations
+- Login/Profile
+2. Hero section
+
+- Heading: "Find the Best Food Within Your Budget"
+- Subtitle: "Let AI compare restaurants, prices and ratings for you."
+- Food-themed illustration.
+3. Search section
+
+- Food name or cuisine
+- Location
+- Budget
+- Search button
+
+--- result.jsx
+Display restaurant cards containing:
+- Restaurant name
+- Food image
+- Rating and number of reviews
+- Food price
+- Delivery estimate
+- Offers and discounts
+- Estimated total 
+
+Compare restaurants side by side:
+Feature	   Restaurant A	   Restaurant B
+Rating	           4.5	       4.2
+Food price 	       ₹180	       ₹150
+Delivery fee	  ₹30	       ₹20
+Other  charges	  ₹10	       ₹15
+Estimated total	  ₹220	       ₹185
+Delivery time	  25 min        35 min
+
+All values are illustrative.
+
+Add comparison indicators:
+- Best rating
+- Lowest price
+- Fastest delivery
+- Best value for money
+
+ID	Requirement	Description
+FR-01	User input	Accept food name, cuisine and preferences
+FR-02	Budget management	Allow users to set a maximum budget
+FR-03	Location	Accept the user's delivery location
+FR-04	Restaurant search	Find restaurants matching the request
+FR-05	Menu search	Retrieve available food items and prices
+FR-06	Rating comparison	Compare restaurant ratings and review counts
+FR-07	Price calculation	Calculate item price, delivery fee, taxes and other charges
+FR-08	Coupon discovery	Find applicable discounts and offers
+FR-09	Budget filtering	Exclude options whose verified estimated total exceeds the budget
+FR-10	AI recommendation	Rank the available options and explain the recommendation
+FR-11	Food comparison	Display multiple restaurants side by side
+FR-12	Cart review	Allow users to review their selected item and final price
+FR-13	Order tracking	Show order status when supported by the integration
+FR-14	User preferences	Save preferences and search history
+
+10. ----Testing requirements----
+Before releasing your application, test these scenarios:
+Test case	Expected result
+Search chicken biryani	Relevant food results
+Budget ₹300	Only qualifying options
+No restaurants found	Friendly no-results message
+Missing delivery charges	Show total as unverified, not exact
+Invalid API key	Secure error handling
+MCP server unavailable	Display integration error
+Restaurant unavailable	Exclude or mark unavailable
+Coupon not applicable	Do not subtract its value
+Final cart exceeds budget	Warn the user
+User cancels order	Do not place order

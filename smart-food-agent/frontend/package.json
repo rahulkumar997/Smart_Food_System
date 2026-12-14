@@ -1,0 +1,21 @@
+{
+  "name": "smart-food-agent",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/server": "^1.9.2",
+    "@supabase/supabase-js": "^2.120.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "lucide-react": "^1.85.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.18.7",
+    "vite": "^7.0.0"
+  }
+}
